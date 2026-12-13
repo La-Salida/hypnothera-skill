@@ -1,6 +1,6 @@
 # Hypnothera Personal Session — Claude Code, Codex, Cursor and Gemini CLI plugin
 
-A plugin for Claude Code, Codex, Cursor and Gemini CLI (and a portable skill for other AI agents): turn what
+A plugin for Claude Code, Codex, Cursor and Gemini CLI (and portable skills for other AI agents): turn what
 your assistant already knows about you into a personalized hypnosis session or
 multi-day journey on [hypnothera.ai](https://hypnothera.ai).
 
@@ -8,6 +8,16 @@ Your conversations never leave your assistant. The skill distills a short,
 anonymous brief, shows it to you for approval, and only the approved brief
 travels to hypnothera.ai — in the link's URL fragment, which browsers don't
 send to servers.
+
+## Skills
+
+| Skill | When to use it |
+|---|---|
+| [`personal-session`](skills/personal-session/SKILL.md) | A session or journey from what your assistant already knows. This is also the brief, approval gate, MCP tools, credits, and handoff link the other two follow. |
+| [`level-up-journey`](skills/level-up-journey/SKILL.md) | A kind check-in on where your attention is these days, using a seven-stage reflection lens, then a journey aimed at the next stage. |
+| [`rewire-loops-journey`](skills/rewire-loops-journey/SKILL.md) | Up to three repeating habit loops, then a 7-, 14-, or 30-day journey plus tiny daily exercises. |
+
+The check-in and the loop analysis stay in the chat. They are not part of the brief.
 
 ## Install (Claude Code — recommended)
 
@@ -19,6 +29,7 @@ This repo is its own plugin marketplace. Inside Claude Code:
 ```
 
 Then ask: *"Make me a hypnosis session based on what you know about me."*
+You can also ask where you are stuck in your growth, or which habit you keep repeating.
 
 **Already have a Hypnothera account?** The plugin bundles a remote MCP server.
 Run `/mcp`, select **hypnothera**, and choose **Authenticate** — a browser
@@ -92,8 +103,14 @@ Full reference: https://hypnothera.ai/help/api-and-agents
 ## Install (manual skill file)
 
 For claude.ai (upload as a skill under Settings → Capabilities, or add to a
-project), Codex, or any agent that reads skill files, use
-[`skills/personal-session/SKILL.md`](skills/personal-session/SKILL.md), or:
+project), Codex, or any agent that reads skill files, use the skill files in
+this repo:
+
+- [`skills/personal-session/SKILL.md`](skills/personal-session/SKILL.md)
+- [`skills/level-up-journey/SKILL.md`](skills/level-up-journey/SKILL.md)
+- [`skills/rewire-loops-journey/SKILL.md`](skills/rewire-loops-journey/SKILL.md)
+
+`personal-session` is also published as a single file:
 
 ```bash
 mkdir -p ~/.claude/skills/hypnothera-personal-session && \
@@ -101,14 +118,16 @@ curl -fsSL https://hypnothera.ai/skills/hypnothera-session/SKILL.md \
   -o ~/.claude/skills/hypnothera-personal-session/SKILL.md
 ```
 
+The two companion skills are in this repo only. They are not on that URL yet.
+
 More: https://hypnothera.ai/tools/agent-skill
 
 ## Notes
 
-- The canonical copy of the skill lives at
-  `skills/personal-session/SKILL.md` in this repo and is mirrored at
-  `https://hypnothera.ai/skills/hypnothera-session/SKILL.md` (web repo
-  `public/skills/hypnothera-session/SKILL.md`). Keep the two in sync when
-  editing.
+- The canonical copies live under `skills/` in this repo. `personal-session`
+  is mirrored at `https://hypnothera.ai/skills/hypnothera-session/SKILL.md`
+  (landing repo `public/skills/hypnothera-session/SKILL.md`). Keep that
+  mirror in sync when editing it. `level-up-journey` and
+  `rewire-loops-journey` are not in `public/skills/` yet.
 - Hypnothera is a wellness and self-improvement tool for relaxation, focus,
   sleep quality, and confidence — not a medical service.
