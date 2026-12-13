@@ -1,7 +1,7 @@
 {
 	"name": "hypnothera",
-	"version": "1.2.1",
-	"description": "Turn what your AI assistant knows about you into a personalized hypnosis session or multi-day journey on hypnothera.ai. Builds a short, anonymous brief you approve first and never sends chat logs.",
+	"version": "1.3.0",
+	"description": "Turn what your AI assistant knows about you into a personalized hypnosis session or multi-day journey on hypnothera.ai, including a level-up check-in and a habit-loop rewire plan. Builds a short, anonymous brief you approve first and never sends chat logs or the check-in itself.",
 	"author": {
 		"name": "Hypnothera",
 		"email": "hello@hypnothera.ai"
@@ -9,9 +9,13 @@
 	"homepage": "https://hypnothera.ai/tools/agent-skill",
 	"repository": "https://github.com/La-Salida/hypnothera-skill",
 	"license": "MIT",
-	"keywords": ["hypnosis", "wellness", "sleep", "focus", "confidence", "relaxation", "mental-rehearsal", "guided-audio"],
+	"keywords": ["hypnosis", "wellness", "sleep", "focus", "confidence", "relaxation", "mental-rehearsal", "guided-audio", "habits"],
 	"logo": "assets/logo.png",
-	"skills": "./skills/",
+	"skills": [
+		"./skills/personal-session/",
+		"./skills/level-up-journey/",
+		"./skills/rewire-loops-journey/"
+	],
 	"mcpServers": {
 		"hypnothera": {
 			"url": "https://hypnothera.ai/api/mcp"

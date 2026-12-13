@@ -1,7 +1,7 @@
 {
 	"name": "hypnothera",
-	"version": "1.2.1",
-	"description": "Turn what your AI assistant knows about you into a personalized hypnosis session or multi-day journey on hypnothera.ai. Builds a short, anonymous brief you approve first — never sends chat logs.",
+	"version": "1.3.0",
+	"description": "Turn what your AI assistant knows about you into a personalized hypnosis session or multi-day journey on hypnothera.ai, including a level-up check-in and a habit-loop rewire plan. Builds a short, anonymous brief you approve first — never sends chat logs or the check-in itself.",
 	"author": {
 		"name": "Hypnothera",
 		"email": "hello@hypnothera.ai",
@@ -10,8 +10,12 @@
 	"homepage": "https://hypnothera.ai/tools/agent-skill",
 	"repository": "https://github.com/La-Salida/hypnothera-skill",
 	"license": "MIT",
-	"keywords": ["hypnosis", "personalized hypnosis", "wellness", "relaxation", "sleep", "focus", "confidence", "mental-rehearsal", "guided audio"],
-	"skills": "./skills/",
+	"keywords": ["hypnosis", "personalized hypnosis", "wellness", "relaxation", "sleep", "focus", "confidence", "mental-rehearsal", "guided audio", "habits"],
+	"skills": [
+		"./skills/personal-session/",
+		"./skills/level-up-journey/",
+		"./skills/rewire-loops-journey/"
+	],
 	"mcpServers": {
 		"hypnothera": {
 			"type": "http",
@@ -21,7 +25,7 @@
 	"interface": {
 		"displayName": "Hypnothera",
 		"shortDescription": "Personalized hypnosis sessions and journeys",
-		"longDescription": "Hypnothera turns what your assistant knows about your goals into a personalized guided hypnosis session or a multi-day journey, rendered as audio in the voice you choose. Search the free library of ready-made sessions, create your own for sleep, focus, confidence or mental rehearsal before a big day, and continue journeys day by day. The skill builds a short, anonymous brief you approve first and never sends chat logs. A wellness and self-improvement tool.",
+		"longDescription": "Hypnothera turns what your assistant knows about your goals into a personalized guided hypnosis session or a multi-day journey, rendered as audio in the voice you choose. Search the free library of ready-made sessions, create your own for sleep, focus, confidence or mental rehearsal before a big day, and continue journeys day by day. Companion skills add a seven-stage level-up check-in and a habit-loop rewire plan, then use the same approved brief. The skills build a short, anonymous brief you approve first and never send chat logs or the check-in itself. A wellness and self-improvement tool.",
 		"developerName": "Hypnothera",
 		"category": "Lifestyle",
 		"capabilities": ["Read", "Write"],
@@ -30,8 +34,8 @@
 		"termsOfServiceURL": "https://hypnothera.ai/terms",
 		"defaultPrompt": [
 			"Make me a sleep session from what you know about me",
-			"Prep me for my interview with a hypnosis session",
-			"Turn my goals into a 7-day hypnosis journey"
+			"Where am I stuck in my growth, and build a journey for the next step",
+			"Help me rewire a habit I keep repeating, over 14 days"
 		],
 		"brandColor": "#8B45D6",
 		"composerIcon": "./assets/icon.png",
